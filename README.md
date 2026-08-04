@@ -8,12 +8,30 @@
 
 ## 示例视频
 
-| 示例 | 内容 | 规格 |
-| --- | --- | --- |
-| [Flow 纸张拼贴示例](examples/flow-paper-collage.mp4) | 流动感与抽象纸张元素的短镜头 | 1920×1080 · 24 fps · 3 秒 |
-| [经济知识纸张拼贴示例](examples/economic-knowledge-paper-collage.mp4) | 以经济知识为主题的纸张拼贴短镜头 | 1920×1080 · 24 fps · 4 秒 |
+<table>
+  <tr>
+    <th>Flow 纸张拼贴示例</th>
+    <th>经济知识纸张拼贴示例</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="examples/flow-paper-collage.mp4">
+        <img src="examples/flow-paper-collage-preview.gif" width="360" alt="Flow 纸张拼贴示例动图预览">
+      </a>
+    </td>
+    <td align="center">
+      <a href="examples/economic-knowledge-paper-collage.mp4">
+        <img src="examples/economic-knowledge-paper-collage-preview.gif" width="360" alt="经济知识纸张拼贴示例动图预览">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">3 秒 · 1920×1080 · 24 fps</td>
+    <td align="center">4 秒 · 1920×1080 · 24 fps</td>
+  </tr>
+</table>
 
-> 在 GitHub 中点击文件链接即可查看或下载视频。
+> 动图会在 README 中直接播放；点击任一动图可打开原始 MP4（含音频）。
 
 ## 功能亮点
 
