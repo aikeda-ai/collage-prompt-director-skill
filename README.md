@@ -15,12 +15,12 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="examples/flow-paper-collage.mp4">
+      <a href="https://aikeda-ai.github.io/collage-prompt-director-skill/demo/flow.html">
         <img src="examples/flow-paper-collage-preview.gif" width="360" alt="Flow 纸张拼贴示例动图预览">
       </a>
     </td>
     <td align="center">
-      <a href="examples/economic-knowledge-paper-collage.mp4">
+      <a href="https://aikeda-ai.github.io/collage-prompt-director-skill/demo/economic-knowledge.html">
         <img src="examples/economic-knowledge-paper-collage-preview.gif" width="360" alt="经济知识纸张拼贴示例动图预览">
       </a>
     </td>
@@ -31,7 +31,7 @@
   </tr>
 </table>
 
-> 动图会在 README 中直接播放；点击任一动图可打开原始 MP4（含音频）。
+> 动图会在 README 中直接播放；点击任一动图会打开带声音和播放控件的原始 MP4。
 
 ## 功能亮点
 
