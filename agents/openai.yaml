@@ -1,0 +1,7 @@
+interface:
+  display_name: "Collage Prompt Director"
+  short_description: "引导选择素材、参考风格与镜头时长，再生成拼贴分镜和提示词"
+  default_prompt: "Use $collage-prompt-director to guide me through choosing my source type, style references, and preferred shot duration before creating the storyboard and collage video prompts."
+
+policy:
+  allow_implicit_invocation: true

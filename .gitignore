@@ -1,0 +1,23 @@
+# Sensitive configuration
+.env
+backend/.env
+*.key
+*.pem
+
+# Local notes
+memory.md
+AGENTS.md
+*.local.md
+*.draft.md
+
+# Python
+__pycache__/
+*.py[cod]
+
+# System files and logs
+.DS_Store
+*.log
+
+# Skill runtime artifacts
+work/
+outputs/
