@@ -99,9 +99,17 @@ git clone https://github.com/aikeda-ai/collage-prompt-director-skill.git ~/.code
 - 检查 A-roll 时需要本机安装 `ffprobe` 和 `ffmpeg`。
 - 本地 Whisper 为可选项；可用时，检查工具可产出带时间戳的转写初稿。
 
-## License
+## 许可与使用范围
 
-MIT
+本项目当前采用 [免费非商业使用授权协议](LICENSE)（自定义许可，属于源码公开，不属于 OSI 认可的开源许可）。**仅限免费、非商业使用；禁止转售，禁止商业使用。使用本项目生成或制作的报告、文档、图表、图像、动效及成品视频等内容也不得用于商业用途。**
+
+商业接单、客户委托、商业经营分析、广告、带货、品牌宣传、付费课程及其他营利性业务或内容制作，须事先取得作者明确书面授权。免费分享原版或修改版时，须保留版权声明和完整许可。第三方软件、素材及用户自有数据的权利保持不变。
+
+### 历史 MIT 授权边界
+
+此变更从新增授权说明及后续有权另行许可的新增或修改内容起适用。此前按 MIT 发布或已取得 MIT 授权的内容，其原有权限继续有效，本次修改不会自动撤回旧版本的商用、转售等权利。
+
+许可变更前最后提交：[`54c2b50`](https://github.com/aikeda-ai/collage-prompt-director-skill/tree/54c2b501d942e15193d9f5aaf83b1dde0a138760)。历史 MIT 声明见 [LICENSE-LEGACY.md](LICENSE-LEGACY.md)；具体适用范围以 [LICENSE](LICENSE) 为准。
 
 <!-- AUTO-README-START -->
 
